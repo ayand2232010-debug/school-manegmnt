@@ -1,0 +1,6 @@
+{
+  "name": "School Management System ERP",
+  "description": "Comprehensive School Management ERP System with multi-role dashboard, student/teacher/class management, attendance, fees, exams, library, transport, payroll, inventory, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
